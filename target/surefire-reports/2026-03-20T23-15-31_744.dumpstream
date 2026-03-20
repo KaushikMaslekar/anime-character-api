@@ -1,5 +1,0 @@
-# Created at 2026-03-20T23:15:31.907
-Boot Manifest-JAR contains absolute paths in classpath 'D:\StudyStuff\SpringBoot\anime-character-api\target\test-classes'
-Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
-'other' has different root
-
